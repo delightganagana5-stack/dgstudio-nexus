@@ -1,5 +1,5 @@
 
-<?phP
+<?php
 // DGStudio Nexus - Homepage
 ?>
 <!DOCTYPE html>
@@ -11,7 +11,7 @@
     <!-- SEO -->
     <title>Delight Ganagana | Founder of DGStudio Nexus</title>
 
-    <meta name="description" content="Discover Delight Ganagana, founder of DGStudio Nexus, an emerging digital creative brand focused on web development, game development, UI/UX design and video editing.">
+    <meta name="description" content="Discover Delight Ganagana, founder of DGStudio Nexus, a digital creative brand focused on web development, game development, UI/UX design and video editing.">
 
     <meta name="author" content="Delight Ganagana">
     <meta name="robots" content="index, follow">
@@ -19,14 +19,50 @@
 
     <link rel="canonical" href="https://dgstudio-nexus.site.je/">
 
-    <!-- Open Graph -->
+    <!-- GOOGLE STRUCTURED DATA -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://dgstudio-nexus.site.je/#founder",
+          "name": "Delight Ganagana",
+          "jobTitle": "Founder of DGStudio Nexus",
+          "url": "https://dgstudio-nexus.site.je/"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://dgstudio-nexus.site.je/#organization",
+          "name": "DGStudio Nexus",
+          "url": "https://dgstudio-nexus.site.je/",
+          "founder": {
+            "@id": "https://dgstudio-nexus.site.je/#founder"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://dgstudio-nexus.site.je/#website",
+          "url": "https://dgstudio-nexus.site.je/",
+          "name": "DGStudio Nexus",
+          "publisher": {
+            "@id": "https://dgstudio-nexus.site.je/#organization"
+          },
+          "creator": {
+            "@id": "https://dgstudio-nexus.site.je/#founder"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- SOCIAL MEDIA PREVIEW -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Delight Ganagana | DGStudio Nexus">
     <meta property="og:description" content="Building modern digital experiences through creativity, technology and innovation.">
     <meta property="og:url" content="https://dgstudio-nexus.site.je/">
     <meta property="og:site_name" content="DGStudio Nexus">
 
-    <!-- Twitter Preview -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Delight Ganagana | DGStudio Nexus">
     <meta name="twitter:description" content="Digital creativity, web development, game development and innovation.">
