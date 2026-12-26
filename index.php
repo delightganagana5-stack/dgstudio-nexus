@@ -1,5 +1,5 @@
 
-<?php
+<?phP
 // DGStudio Nexus - Homepage
 ?>
 <!DOCTYPE html>
@@ -7,8 +7,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="DGStudio Nexus - Digital innovation by Delight Ganagana.">
-    <title>DGStudio Nexus | Digital Innovation</title>
+
+    <!-- SEO -->
+    <title>Delight Ganagana | Founder of DGStudio Nexus</title>
+
+    <meta name="description" content="Discover Delight Ganagana, founder of DGStudio Nexus, an emerging digital creative brand focused on web development, game development, UI/UX design and video editing.">
+
+    <meta name="author" content="Delight Ganagana">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+
+    <link rel="canonical" href="https://dgstudio-nexus.site.je/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Delight Ganagana | DGStudio Nexus">
+    <meta property="og:description" content="Building modern digital experiences through creativity, technology and innovation.">
+    <meta property="og:url" content="https://dgstudio-nexus.site.je/">
+    <meta property="og:site_name" content="DGStudio Nexus">
+
+    <!-- Twitter Preview -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Delight Ganagana | DGStudio Nexus">
+    <meta name="twitter:description" content="Digital creativity, web development, game development and innovation.">
+
+    <meta name="theme-color" content="#080808">
 
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
